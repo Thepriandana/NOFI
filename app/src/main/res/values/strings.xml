@@ -1,0 +1,112 @@
+<resources>
+    <string name="app_name">NOFI</string>
+    <string name="app_slogan">Neural Orchid Finder </string>
+    <string name="app_oath">724953589304-tkqh89pmsgfbm5gac7mlr22st3u9e6hg.apps.googleusercontent.com</string>
+
+    <string name="model_ver_default">1.0.0</string>
+
+    <string name="scan_orchid">Scan Orchid</string>
+    <string name="scan_live">Live Recognition</string>
+    <string name="scan_live_notsupport">Your phone doesn\'t support live recognition</string>
+    <string name="scan_live_cameraerror">Error when using camera</string>
+    <string name="scan_live_start">Start Scanning</string>
+    <string name="scan_live_stop">Stop Scanning</string>
+    <string name="scan_live_waiting">Waiting…</string>
+    <string name="scan_local">From Gallery</string>
+
+    <string name="sign_in">Sign In!</string>
+    <string name="sign_in_success">Sign In Success!</string>
+    <string name="sign_reg_name">Name</string>
+    <string name="sign_reg_success">Registration Completed!</string>
+    <string name="sign_reg_submit">Submit</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="sign_out_success">Sign Out Success!</string>
+
+    <string name="sync_button">Update model</string>
+    <string name="sync_fullfil">Model is on the latest version</string>
+    <string name="sync_progress">Downloading the latest model&#8230;</string>
+    <string name="sync_error">An error occurred when downloading model!</string>
+    <string name="sync_success">Success downloading the latest model!</string>
+
+    <string name="RC_PERMISSION">18787</string>
+    <string name="RC_LOCAL">18788</string>
+    <string name="RC_SIGN">9001</string>
+
+    <string name="error_permission">Permission denied!</string>
+    <string name="error_sign_in">Sign in failed!</string>
+    <string name="error_sign_reg_name_empty">Please fill in name field!</string>
+    <string name="error_base_write">Error when writing file!</string>
+
+    <string name="loading_wait">Please wait&#8230;</string>
+    <string name="db_orchid">orchidspecies</string>
+    <string name="db_orchid_img">orchidpics/</string>
+    <string name="db_user">users</string>
+    <string name="db_feedback_post">orchidpost</string>
+    <string name="db_feedback_img">orchidimage</string>
+    <string name="db_feedback_pics">orchidpostpics/</string>
+    <string name="db_model">orchidmodel</string>
+
+    <string name="create_success">Success adding page!</string>
+    <string name="update_success">Update success!</string>
+    <string name="create_empty_image">Please insert species image!</string>
+    <string name="cu_exist_name">The species name already exists!</string>
+    <string name="cu_empty_name">Please insert species name!</string>
+    <string name="cu_empty_desc">Please insert species description!</string>
+    <string name="cu_name">Species Name</string>
+    <string name="cu_fragance">Fragrance</string>
+    <string name="cu_temperature">Temperature</string>
+    <string name="cu_growth">Growth Medium</string>
+    <string name="cu_branch">Branch Type</string>
+    <string name="cu_sunlight">Sun Exposure</string>
+    <string name="cu_desc">Description</string>
+    <string name="remove_success">Remove success!</string>
+    <string name="remove_message">Do you want to remove this info?</string>
+
+    <string name="list_search">Find by orchid name</string>
+
+    <string name="view_feedback">View feedback</string>
+    <string name="view_del_win">Confirm remove</string>
+    <string name="view_del">Are you sure you want to delete it?</string>
+    <string name="feedback_desc">Orchid description</string>
+    <string name="feedback_addimage">Add Orchid Image</string>
+    <string name="feedback_submit">Submit</string>
+    <string name="feedback_success">Thank you for your feedback!</string>
+    <string name="feedback_sign">Please sign in first!</string>
+
+    <array name="crud_branch">
+        <item value="Umbel">Umbel</item>
+        <item value="Catkin">Catkin</item>
+        <item value="Raceme">Raceme</item>
+        <item value="Corymb">Corymb</item>
+        <item value="Cyme">Cyme</item>
+        <item value="Dischasium">Dischasium</item>
+        <item value="Head">Head</item>
+        <item value="Panicle">Panicle</item>
+        <item value="Spike">Spike</item>
+    </array>
+    <array name="crud_temperature">
+        <item value="Warm (28-32C)">Warm (28-32C)</item>
+        <item value="Normal (17-28)">Normal (17-28C)</item>
+        <item value="Cold (12-17C)">Cold (12-17C)</item>
+    </array>
+
+    <array name="crud_sunlight">
+        <item value="Full Sunlight">Full sunlight, placed outside</item>
+        <item value="Ample Sunlight">Ample amount of light, placed outside</item>
+        <item value="Normal Sunlight">Average amount of light</item>
+        <item value="Little Sunlight">Very little, must be well-shaded</item>
+        <item value="No Sunlight">Fully shaded</item>
+    </array>
+
+    <array name="crud_growthMedium">
+        <item value="Epifit">Epiphyte</item>
+        <item value="Litofit">Lithophyte</item>
+        <item value="Terestrial">Terrestrial</item>
+        <item value="Any">Any</item>
+    </array>
+    <array name="crud_fragance">
+        <item value="true">Yes</item>
+        <item value="false">No</item>
+    </array>
+
+</resources>

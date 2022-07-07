@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="kisai.nofi">
+    <uses-sdk />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" />
+    <uses-feature android:name="android.hardware.camera.autofocus" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme">
+        <activity android:name=".splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".dashboard"></activity>
+        <activity android:name=".register"></activity>
+        <activity android:name=".listOrchid"></activity>
+        <activity android:name=".readOrchidInfo"></activity>
+        <activity android:name=".sendFeedback"></activity>
+        <activity android:name=".viewFeedback"></activity>
+
+        <activity android:name=".Admin.createOrchidInfo"></activity>
+        <activity android:name=".Admin.editOrchidInfo"></activity>
+        <activity android:name=".Admin.removeOrchidInfo"></activity>
+
+        <activity android:name=".Scan.scanLocal"></activity>
+        <activity android:name=".Scan.scanLive"></activity>
+    </application>
+
+</manifest>
